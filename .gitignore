@@ -1,0 +1,6 @@
+BadClientExample/bin/**
+BadClientExample/obj/**
+GoodClientExample/bin/**
+GoodClientExample/obj/**
+SimpleHttpServer/bin/**
+SimpleHttpServer/obj/**
