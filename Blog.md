@@ -209,15 +209,15 @@ var client = new HttpClient(handler);
 
 记住一句话就行：
 
-> **HttpClient is intended to be instantiated once and reused throughout the life of an application.**
+> **HttpClient 的设计意图是：创建一次，并在应用程序整个生命周期内重复使用。**
 
-下次 Code Review 看到 `using var client = new HttpClient()` 的时候，记得提醒一下同事。
+下次做 Code Review 看到 `using var client = new HttpClient()` 的时候，记得提醒一下同事。
 
 ## 参考资料
 
-- [You're using HttpClient wrong and it is destabilizing your software](https://aspnetmonsters.com/2016/08/2016-08-27-httpclientwrong/)
-- [HttpClient Class - Microsoft Docs](https://learn.microsoft.com/en-us/dotnet/api/system.net.http.httpclient)
-- [Use IHttpClientFactory to implement resilient HTTP requests](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/use-httpclientfactory-to-implement-resilient-http-requests)
+- [你把 HttpClient 用错了，它正在拖垮你的软件](https://aspnetmonsters.com/2016/08/2016-08-27-httpclientwrong/)
+- [HttpClient 类（Microsoft 文档）](https://learn.microsoft.com/en-us/dotnet/api/system.net.http.httpclient)
+- [使用 IHttpClientFactory 实现更可靠的 HTTP 请求（Microsoft 文档）](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/implement-resilient-applications/use-httpclientfactory-to-implement-resilient-http-requests)
 
 ---
 
